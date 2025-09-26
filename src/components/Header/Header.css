@@ -1,0 +1,95 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: var(--light-background);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--text-color-light);
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary-blue);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+  color: var(--text-color-dark);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hamburger {
+  display: none; /* Escondido por padrão */
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--text-color-light);
+}
+
+/* --- Media Query para Responsividade --- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Esconde o menu de navegação */
+    position: absolute;
+    top: 100%; /* Começa logo abaixo do header */
+    right: 0;
+    width: 100%;
+    background-color: var(--light-background);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: block; /* Mostra o menu quando ativo */
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  .nav-links ul li {
+    padding: 1rem 0;
+  }
+
+  .hamburger {
+    display: block; /* Mostra o ícone de hambúrguer */
+  }
+
+  .btn-primary {
+    display: none; /* Opcional: esconder o botão principal no mobile */
+  }
+}

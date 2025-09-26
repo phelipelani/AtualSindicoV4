@@ -1,0 +1,39 @@
+/* Usando as cores do seu design */
+:root {
+  --primary-green: #2ecc71;
+  --primary-blue: #3498db;
+  --dark-background: #0f172a; /* Cor do footer */
+  --light-background: #ffffff;
+  --text-color-dark: #f8f9fa;
+  --text-color-light: #333;
+  --gradient-start: #1dd1a1;
+  --gradient-end: #4a90e2;
+}
+
+/* Reset Básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif; /* Sugestão de fonte moderna */
+}
+
+body {
+  background-color: var(--light-background);
+  color: var(--text-color-light);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}

@@ -1,0 +1,59 @@
+.how-section {
+  padding: 4rem 5%;
+  background-color: #f8f9fa; /* Mesma cor de fundo do Hero para alternar */
+  text-align: center;
+}
+
+.how-title-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.how-title-container .text-green {
+  color: var(--primary-green);
+}
+
+.how-title-container p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 3rem;
+}
+
+.how-cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.how-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 350px;
+  text-align: left;
+}
+
+.how-card-icon {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.how-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.how-card p {
+  color: #6c757d;
+  line-height: 1.6;
+}

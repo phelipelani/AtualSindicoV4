@@ -1,0 +1,67 @@
+.footer-section {
+  background-color: var(--dark-background);
+  color: #a0aec0; /* Um cinza mais claro */
+  padding-top: 4rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 0 5% 3rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-section h4 {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-about, .footer-contact, .footer-specialties {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-about p {
+  line-height: 1.7;
+}
+
+.footer-contact ul, .footer-specialties ul {
+  list-style: none;
+}
+
+.footer-contact li, .footer-specialties li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.footer-contact a {
+  color: #a0aec0;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: white;
+}
+
+.footer-specialties svg {
+  color: var(--primary-green);
+}
+
+.footer-bottom {
+  border-top: 1px solid #2d3748;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}
