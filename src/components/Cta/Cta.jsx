@@ -7,7 +7,7 @@ const Cta = () => {
   // --- INÍCIO DA ALTERAÇÃO ---
 
   // 1. Defina o número de telefone da sua empresa aqui (apenas números, com código do país e DDD)
-  const phoneNumber = '5511999998888'; // Exemplo: 55 (Brasil) + 11 (DDD SP) + 999998888
+  const phoneNumber = '551238838005'; // Exemplo: 55 (Brasil) + 11 (DDD SP) + 999998888
 
   // 2. Defina uma mensagem padrão (opcional)
   const message = 'Olá! Gostaria de saber mais sobre a administração de condomínios.';
@@ -27,7 +27,7 @@ const Cta = () => {
         viewport={{ once: true }}
       >
         <h2>Revolucione seu condomínio hoje mesmo</h2>
-        <p>Junte-se aos mais de 20 condomínios que já transformaram sua gestão conosco</p>
+        <p>Junte-se aos mais de 30 condomínios que já transformaram sua gestão conosco</p>
 
         {/* O botão agora é uma tag <a> com o link do WhatsApp */}
         <a

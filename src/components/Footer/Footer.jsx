@@ -14,9 +14,9 @@ const Footer = () => {
         <div className="footer-contact">
           <h4>Contato Rápido</h4>
           <ul>
-            <li><FaPhone /><a href="tel:11999999999">(11) 99999-9999</a></li>
+            <li><FaPhone /><a href="tel:1238838005">(12) 3883-8005</a></li>
             <li><FaEnvelope /><a href="mailto:contato@atualsindico.com.br">contato@atualsindico.com.br</a></li>
-            <li><FaMapMarkerAlt /><span>São Paulo, SP</span></li>
+            <li><FaMapMarkerAlt /><span>Caraguatatuba, SP</span></li>
           </ul>
         </div>
         <div className="footer-specialties">

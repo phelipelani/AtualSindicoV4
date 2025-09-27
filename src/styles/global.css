@@ -1,12 +1,12 @@
 /* Usando as cores do seu design */
 :root {
-  --primary-green: #2ecc71;
+  --primary-green: #7500A4;
   --primary-blue: #3498db;
   --dark-background: #0f172a; /* Cor do footer */
   --light-background: #ffffff;
   --text-color-dark: #f8f9fa;
   --text-color-light: #333;
-  --gradient-start: #1dd1a1;
+  --gradient-start: #7500A4;
   --gradient-end: #4a90e2;
 }
 
