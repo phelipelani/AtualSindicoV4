@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import './Hero.css';
-
+import logo from '../../assets/lg1.png'
 // O componente agora recebe a propriedade 'onSolicitarPropostaClick'
 const Hero = ({ onSolicitarPropostaClick }) => {
   return (
@@ -34,9 +34,13 @@ const Hero = ({ onSolicitarPropostaClick }) => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
       >
-        <div className="image-icon">🏢</div>
-        <span>Seu Logo Aqui</span>
-        <p>Imagem do prédio/equipe</p>
+        <div className="image-icon">
+              <img 
+          src={logo} // 3. Usando a variável importada
+          alt="Logo do React girando" 
+          className="logo"
+        />
+        </div>
       </motion.div>
     </section>
   );
