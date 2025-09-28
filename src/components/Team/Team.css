@@ -1,0 +1,46 @@
+/* src/components/Team/Team.css */
+.team-section {
+  padding: 4rem 5%;
+  background-color: #fff;
+}
+.team-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.team-placeholder-photo {
+  /* Estilo provisório para a foto */
+  flex: 1;
+  min-width: 300px;
+  height: 350px;
+
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #6c757d;
+  font-weight: 600;
+}
+.team-photo {
+  width: 100%;
+  border-radius: 50%;
+}
+.team-content {
+  flex: 1.5;
+  min-width: 300px;
+}
+.team-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.team-content p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}

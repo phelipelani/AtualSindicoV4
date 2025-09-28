@@ -1,3 +1,5 @@
+/* src/components/Cta/Cta.css */
+
 .cta-section {
   padding: 5rem 5%;
   background: linear-gradient(90deg, var(--gradient-start) 0%, var(--primary-blue) 100%);
@@ -20,7 +22,7 @@
   background-color: white;
   color: var(--primary-blue);
   padding: 1rem 2.5rem;
-  border-radius: 50px; /* Mais arredondado */
+  border-radius: 50px;
   font-size: 1.1rem;
   font-weight: 600;
   display: inline-flex;
@@ -28,9 +30,26 @@
   gap: 0.75rem;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
   transition: all 0.3s ease;
+  
+  /* NOSSA IMPLEMENTAÇÃO: Animação de pulso */
+  animation: pulse 2s infinite;
 }
 
 .cta-button:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  animation: none; /* Pausa a animação no hover para não interferir */
+}
+
+/* NOSSA IMPLEMENTAÇÃO: Keyframes para a animação de pulso */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
 }

@@ -1,11 +1,14 @@
+// src/components/Hero/Hero.jsx
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import './Hero.css';
 import logo from '../../assets/lg1.png'
-// O componente agora recebe a propriedade 'onSolicitarPropostaClick'
+
 const Hero = ({ onSolicitarPropostaClick }) => {
   return (
-    <section className="hero-section">
+    // NOSSA IMPLEMENTAÇÃO: Adicionada a classe de fundo sutil
+    <section className="hero-section section-bg">
       <motion.div
         className="hero-content"
         initial={{ opacity: 0, x: -50 }}
@@ -14,17 +17,17 @@ const Hero = ({ onSolicitarPropostaClick }) => {
       >
         <span className="hero-badge">⭐ Líder em administração predial</span>
         <h1>
-          Seu condomínio <span className="text-green">bem</span> <span className="text-blue">administrado</span>
+          Seu condomínio <span className="text-gradient">bem administrado</span>
         </h1>
         <p className="hero-description">
           Transformamos a gestão do seu condomínio com tecnologia, transparência e a experiência de mais de 20 anos no mercado.
         </p>
         <div className="hero-buttons">
-          {/* O evento onClick agora chama a função recebida pela propriedade */}
           <button className="btn btn-solicitar" onClick={onSolicitarPropostaClick}>
             Solicitar Proposta
           </button>
-          <button className="btn btn-cases">Ver Cases de Sucesso</button>
+          {/* NOSSA IMPLEMENTAÇÃO: Adicionado href para rolar a página */}
+          <a href="#casos-sucesso" className="btn btn-cases">Ver Cases de Sucesso</a>
         </div>
       </motion.div>
 
@@ -36,8 +39,8 @@ const Hero = ({ onSolicitarPropostaClick }) => {
       >
         <div className="image-icon">
               <img 
-          src={logo} // 3. Usando a variável importada
-          alt="Logo do React girando" 
+          src={logo}
+          alt="Logo Atual Síndico Profissional" 
           className="logo"
         />
         </div>

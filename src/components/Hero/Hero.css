@@ -1,3 +1,5 @@
+/* src/components/Hero/Hero.css */
+
 .hero-section {
   display: flex;
   align-items: center;
@@ -5,7 +7,7 @@
   padding: 4rem 5%;
   min-height: 90vh;
   gap: 2rem;
-  background-color: #f8f9fa; /* Um branco levemente acinzentado */
+  /* A cor de fundo agora é gerenciada pela classe .section-bg */
 }
 
 .hero-content {
@@ -29,13 +31,7 @@
   margin-bottom: 1.5rem;
 }
 
-.hero-content .text-green {
-  color: var(--primary-green);
-}
-
-.hero-content .text-blue {
-  color: var(--primary-blue);
-}
+/* A classe text-gradient de global.css estiliza o título agora */
 
 .hero-description {
   font-size: 1.1rem;
@@ -54,6 +50,7 @@
   font-weight: 600;
   font-size: 1rem;
   transition: all 0.3s ease;
+  display: inline-block; /* Garante que a tag <a> se comporte como botão */
 }
 
 .btn-solicitar {
@@ -63,7 +60,7 @@
 
 .btn-solicitar:hover {
   transform: translateY(-3px);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(117, 0, 164, 0.3);
 }
 
 .btn-cases {
@@ -91,11 +88,12 @@
   text-align: center;
 }
 
-.image-icon {
-  font-size: 5rem;
+.image-icon img {
+  max-width: 80%;
+  height: auto;
 }
 
-/* --- Responsividade --- */
+/* --- Responsividade (sem alterações) --- */
 @media (max-width: 992px) {
   .hero-section {
     flex-direction: column;

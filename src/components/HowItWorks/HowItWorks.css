@@ -1,6 +1,8 @@
+/* src/components/HowItWorks/HowItWorks.css */
+
 .how-section {
   padding: 4rem 5%;
-  background-color: #f8f9fa; /* Mesma cor de fundo do Hero para alternar */
+  /* background-color gerenciado pela classe .section-bg */
   text-align: center;
 }
 
@@ -9,9 +11,7 @@
   margin-bottom: 0.5rem;
 }
 
-.how-title-container .text-green {
-  color: var(--primary-green);
-}
+/* Classe .text-gradient de global.css cuida do gradiente */
 
 .how-title-container p {
   font-size: 1.1rem;
@@ -27,12 +27,43 @@
 }
 
 .how-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   background-color: white;
   padding: 2rem;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   max-width: 350px;
   text-align: left;
+  border: 2px solid transparent; /* Base para a transição da borda */
+  transition: border-color 0.4s ease;
+  position: relative; /* Necessário para a borda com gradiente */
+  z-index: 1;
+}
+
+/* NOSSA IMPLEMENTAÇÃO: Efeito de borda com gradiente no hover */
+.how-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 2px; /* Espessura da borda */
+  background: linear-gradient(
+    45deg,
+    var(--gradient-start),
+    var(--gradient-end)
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.how-card:hover::before {
+  opacity: 1;
 }
 
 .how-card-icon {
@@ -43,9 +74,18 @@
   align-items: center;
   justify-content: center;
   border-radius: 12px;
-  background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+  background: linear-gradient(
+    45deg,
+    var(--gradient-start),
+    var(--gradient-end)
+  );
   color: white;
   margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.how-card:hover .how-card-icon {
+  transform: scale(1.1) rotate(5deg);
 }
 
 .how-card h3 {
